@@ -1,6 +1,6 @@
 {
-  "version": "1.3",
-  "code": 4,
-  "notes": "新增深夜模式，在设置中统一管理主题、通知使用权和更新。新增订阅管理，支持 ChatGPT Plus、Gemini、Spotify、YouTube、梯子 / VPN 及自定义服务，可关联已有支出。",
-  "sha256": "c7fe3c479ef6a8e986fd7445a94dca780e9df214ed1aba24931109e32203d62e"
+  "version": "1.4",
+  "code": 5,
+  "notes": "支持商户补全、同平台同金额历史建议和交通卡充值快捷填写。导入账单时按交易时间核对，避免同额交易重复入账。",
+  "sha256": "21f74a9984b382b60beb1afe5046f0d6582b323f6e27f7a9cd062758e911d781"
 }
